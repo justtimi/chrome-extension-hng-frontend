@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "AI Page Summarizer",
+  "version": "1.0.0",
+  "description": "An extension that allows users to generate AI summaries",
+  "author": "AFOLAYAN Timileyin Israel",
+  "icons": {
+    "96": "icons/icon96.png",
+    "192": "icons/icon192.png",
+    "512": "icons/icon512.png"
+  },
+  "action": {
+    "default_popup": "popup/index.html",
+    "default_icon": {
+      "48": "icons/icon96.png",
+      "128": "icons/icon192.png"
+    },
+    "default_title": "AI summarizer"
+  },
+  "permissions": ["activeTab", "storage", "scripting"],
+
+  "background": {
+    "service_worker": "background.js"
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["contentScript.js"]
+    }
+  ],
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+S",
+        "mac": "Command+Option+S"
+      }
+    }
+  }
+}
