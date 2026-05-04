@@ -36,5 +36,8 @@
         "mac": "Command+Shift+S"
       }
     }
-  }
+  },
+  "host_permissions": [
+  "http://localhost:5000/*"
+]
 }

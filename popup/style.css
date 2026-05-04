@@ -1,18 +1,19 @@
 body {
   margin: 0;
-  font-family: system-ui, -apple-system, Segoe UI, sans-serif;
-  background: #f6f7fb;
+  font-family: system-ui, Inter, -apple-system, Segoe UI, sans-serif;
+  background: hsl(228, 38%, 97%);
   width: 360px;
 }
 
 .container {
   padding: 16px;
+  border-radius: 16px;
 }
 
 .title {
   font-size: 16px;
   margin-bottom: 12px;
-  color: #111;
+  color: hsl(0, 0%, 7%);
 }
 
 .btn {
@@ -27,8 +28,8 @@ body {
 }
 
 .primary {
-  background: #2563eb;
-  color: white;
+  background: hsl(221, 83%, 53%);
+  color: hsl(0, 0%, 100%);
 }
 
 .primary:hover {
