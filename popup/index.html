@@ -1,33 +1,37 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
     <title>Document</title>
-   
-</head>
-<body>
-  <div class="container">
+  </head>
+  <body>
+    <div class="popup">
+      <div class="popup-header">
+        <h1 class="popup-title">AI Page Summarizer</h1>
 
-    <h2 class="title">AI Page Summarizer</h2>
+        <p class="page-title" id="pageTitle">Ready to summarize this page</p>
+      </div>
 
-    <button id="summarize-button" class="btn primary">
-      Summarize Page
-    </button>
+      <div class="popup-content">
+        <button id="summarize-button" class="btn btn-primary">
+          Summarize Page
+        </button>
 
-    <div id="loader" class="loader hidden">
-      Summarizing...
+        <div id="loader" class="loading hidden">
+          <div class="spinner"></div>
+          <span>Summarizing...</span>
+        </div>
+
+        <div id="output" class="summary-box hidden"></div>
+      </div>
+
+      <div class="popup-footer">
+        <button id="clearBtn" class="btn btn-clear hidden">Clear</button>
+      </div>
     </div>
 
-    <div id="output" class="output hidden"></div>
-
-    <button id="clearBtn" class="btn secondary hidden">
-      Clear
-    </button>
-
-  </div>
-
-  <script src="script.js"></script>
-</body>
+    <script src="script.js"></script>
+  </body>
 </html>
