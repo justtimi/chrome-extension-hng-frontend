@@ -1,6 +1,6 @@
 chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
   if (request.action === "SUMMARIZE") {
-    fetch("http://localhost:5000/summarize", {
+    fetch("https://chrome-extension-hng-backend.vercel.app/api/server", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
