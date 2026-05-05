@@ -1,5 +1,7 @@
 # Chrome Extension for Page Summaries Enhanced by AI
 
+https://chrome-extension-hng-frontend.vercel.app/
+
 ## My Process
 
 ### Phase 1
